@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Productivity Hub</title>
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <link rel="stylesheet" href="../CSS/pomodoro.css" />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <a href="../HTML/index.html">
+          <img src="../logo.png" alt="logo" />
+        </a>
+      </div>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../HTML/index.html">Home</a></li>
+        <li><a href="../HTML/todo.html">To-Do</a></li>
+        <li><a href="../HTML/notes.html">Notes</a></li>
+        <li><a href="../HTML/flashcards.html">Flashcards</a></li>
+        <li><a href="../HTML/pomodoro.html" class="active">Pomodoro</a></li>
+      </ul>
+    </nav>
+
+    <!-- Pomodoro Section -->
+    <div id="timer-msg">Please select a timer before starting:</div>
+
+    <div class="container">
+      <div class="timer">
+        <h1>Pomodoro Timer</h1>
+
+        <div class="btn-container">
+          <button class="button" id="pomodoro-session">Pomodoro</button>
+          <button class="button" id="shortbreak">Short-break</button>
+          <button class="button" id="longbreak">Long-break</button>
+        </div>
+
+        <main>
+          <div class="pomodoro">
+            <div
+              id="pomodoro-timer"
+              class="timer-display"
+              data-duration="25.00"
+            >
+              <h1 class="time">25:00</h1>
+            </div>
+
+            <div id="short-timer" class="timer-display" data-duration="5.00">
+              <h1 class="time">5:00</h1>
+            </div>
+
+            <div id="long-timer" class="timer-display" data-duration="15.00">
+              <h1 class="time">15:00</h1>
+            </div>
+          </div>
+        </main>
+
+        <div class="buttons">
+          <button id="start">START</button>
+          <button id="stop">STOP</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>StudySphere</h3>
+          <p>Your ultimate study companion.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../HTML/index.html">Home</a></li>
+            <li><a href="../HTML/todo.html">To-Do</a></li>
+            <li><a href="../HTML/flashcards.html">Flashcards</a></li>
+            <li><a href="../HTML/pomodoro.html">Pomodoro</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>studysphere@email.com</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 StudySphere</p>
+    </footer>
+
+    <script src="../JS/pomodoro.js"></script>
+    <script src="../JS/script.js"></script>
+  </body>
+</html>
